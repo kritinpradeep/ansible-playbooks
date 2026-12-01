@@ -1,0 +1,7 @@
+---
+- name: Create and configure MongoDB disk
+  hosts: nginx_servers
+  become: true
+
+  roles:
+    - disk

@@ -1,0 +1,7 @@
+---
+- name: Install and configure MongoDB
+  hosts: nginx_servers
+  become: true
+
+  roles:
+    - mongodb
